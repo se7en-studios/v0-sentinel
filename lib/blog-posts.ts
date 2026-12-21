@@ -336,6 +336,66 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "guia-elegir-sistema-monitoreo-incendios",
+    title:
+      "Cómo elegir un sistema de monitoreo de incendios: guía para municipios y brigadas",
+    excerpt:
+      "No todos los sistemas de monitoreo de incendios son iguales. Estas son las cinco preguntas que un municipio o una brigada debería hacerle a cualquier proveedor antes de contratar.",
+    coverImage: "/ig-post-1.jpg",
+    publishedAt: "2026-12-21",
+    keywords: [
+      "sistema de monitoreo de incendios",
+      "monitoreo de incendios para municipios",
+      "brigadas forestales tecnología",
+      "prevención de incendios forestales Argentina",
+    ],
+    relatedLink: {
+      href: "/#piloto",
+      label: "Coordiná un piloto de monitoreo con Sentinel",
+    },
+    pullQuote:
+      "Un sistema de monitoreo de incendios no se elige por la tecnología que usa por dentro. Se elige por lo que puede responder cuando alguien pregunta: '¿en cuánto tiempo nos enteramos?'",
+    body: [
+      {
+        paragraphs: [
+          "Un municipio o una brigada forestal que empieza a evaluar opciones de monitoreo se encuentra rápido con el mismo problema: todos los proveedores hablan de 'tecnología de punta', 'inteligencia artificial' y 'cobertura total', pero esas palabras no dicen nada sobre si el sistema realmente va a funcionar en su territorio. Elegir bien no depende de entender cada detalle técnico, sino de saber qué preguntas hacer antes de firmar un piloto o un contrato.",
+          "Esta guía reúne los criterios que, en nuestra experiencia trabajando con organismos de prevención en la Patagonia, más diferencian a un sistema que efectivamente reduce el tiempo de respuesta de uno que termina siendo una inversión sin uso real.",
+        ],
+      },
+      {
+        heading: "1. ¿Qué cubre el sistema: puntos o territorio?",
+        paragraphs: [
+          "La primera pregunta no es sobre inteligencia artificial, es sobre cobertura. Una cámara fija o una torre de vigilancia cubre un sector dentro de su línea de visión directa; en terreno montañoso o con cobertura boscosa, eso significa zonas ciegas detrás de cada loma. Un sistema apoyado en datos satelitales y geoespaciales, en cambio, cubre el territorio de forma continua, sin depender de dónde se instaló un mástil. Para un municipio con jurisdicción sobre un área extensa, esa diferencia determina si el monitoreo es real o parcial.",
+        ],
+      },
+      {
+        heading: "2. ¿Cómo descarta falsos positivos antes de alertar?",
+        paragraphs: [
+          "No toda fuente de calor es un incendio: rocas calentadas por el sol, quemas controladas autorizadas, maquinaria agrícola. Un sistema sin un filtro de verificación serio termina generando tantas alertas falsas que, tarde o temprano, el personal empieza a desconfiar de todas, incluida la real. Vale la pena pedirle a cualquier proveedor que explique, en concreto, cómo entrena y valida ese filtro, no solo que diga que 'usa IA'.",
+        ],
+      },
+      {
+        heading: "3. ¿Cuánto tiempo pasa entre la detección y la alerta a quien decide?",
+        paragraphs: [
+          "Detectar un foco de calor no sirve de nada si la alerta tarda horas en llegar a la brigada o al área de defensa civil correspondiente. Hay que pedir el circuito completo: quién recibe la alerta, en qué formato (coordenadas geolocalizadas, no una captura de pantalla), y qué pasos manuales hay entre la detección y que un humano esté enterado. Cuantos menos pasos intermedios, menor el margen de error. En Sentinel, nuestra meta de diseño es que ese circuito tarde minutos, no horas; es un objetivo que seguimos validando piloto a piloto, y conviene pedirle lo mismo a cualquier alternativa que se evalúe.",
+        ],
+      },
+      {
+        heading: "4. ¿Qué pasa con los datos después de la temporada?",
+        paragraphs: [
+          "Un sistema de monitoreo serio no debería reiniciar en cero cada verano. Cada foco detectado, cada falso positivo descartado y cada patrón estacional debería quedar como historial que ayude a priorizar zonas de riesgo antes de que empiece la próxima temporada. Si un proveedor no puede mostrar qué se hace con esos datos entre una temporada y la siguiente, probablemente no los esté usando.",
+        ],
+      },
+      {
+        heading: "5. ¿Qué inversión inicial exige y qué pasa si no funciona?",
+        paragraphs: [
+          "Un municipio o una brigada no debería tener que comprometer presupuesto de largo plazo sin haber validado el sistema en su propio territorio. Por eso en Sentinel el primer paso es un piloto de 4 a 8 semanas (estimación que puede variar según la zona), sobre la zona de mayor riesgo, sin inversión inicial en equipos porque todo corre en la nube. Cualquier proveedor debería poder ofrecer algo equivalente: una forma de comprobar que el sistema funciona antes de pedir un compromiso grande.",
+          "Ninguna de estas cinco preguntas tiene una respuesta técnica complicada. Lo que buscan es simple: que quien va a depender de ese sistema en una emergencia real sepa, de antemano, exactamente qué puede esperar de él.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
