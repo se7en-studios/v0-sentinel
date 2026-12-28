@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CONTACT_FALLBACK_EMAIL } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Política de privacidad | Sentinel",
+  title: "Política de privacidad",
   description: "Qué datos recoge el formulario de contacto de Sentinel y para qué se usan.",
   robots: { index: false },
 };

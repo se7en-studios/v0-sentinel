@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
       "monitoreo forestal Patagonia",
     ],
     relatedLink: {
-      href: "/#servicios",
+      href: "/#plataforma",
       label: "Cómo funciona el sistema de detección de Sentinel",
     },
     pullQuote:
@@ -70,7 +70,7 @@ export const blogPosts: BlogPost[] = [
       "gestión de riesgo forestal Argentina",
     ],
     relatedLink: {
-      href: "/#nosotros",
+      href: "/#plataforma",
       label: "Conocé la plataforma de Sentinel",
     },
     pullQuote:
@@ -155,7 +155,7 @@ export const blogPosts: BlogPost[] = [
       "cámaras térmicas monitoreo forestal",
     ],
     relatedLink: {
-      href: "/#capacidades",
+      href: "/#plataforma",
       label: "Ver todas las capacidades de Sentinel",
     },
     pullQuote:
@@ -199,7 +199,7 @@ export const blogPosts: BlogPost[] = [
       "ROI monitoreo forestal",
     ],
     relatedLink: {
-      href: "/#servicios",
+      href: "/#plataforma",
       label: "Cómo funciona el sistema de detección de Sentinel",
     },
     pullQuote:
@@ -242,7 +242,7 @@ export const blogPosts: BlogPost[] = [
       "monitoreo aéreo forestal",
     ],
     relatedLink: {
-      href: "/#servicios",
+      href: "/#plataforma",
       label: "Ver cómo funciona el monitoreo de Sentinel paso a paso",
     },
     pullQuote:
@@ -298,7 +298,7 @@ export const blogPosts: BlogPost[] = [
       "prevención de incendios forestales Argentina",
     ],
     relatedLink: {
-      href: "/#nosotros",
+      href: "/#plataforma",
       label: "Conocé la solución de Sentinel de punta a punta",
     },
     pullQuote:

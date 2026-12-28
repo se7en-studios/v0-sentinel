@@ -49,7 +49,7 @@ const serifAccent = Instrument_Serif({
 const siteUrl = "https://www.sentineltech.com.ar";
 const title = "Sentinel Cloud | Detección temprana de incendios forestales";
 const description =
-  "Detección temprana de incendios forestales con datos satelitales, información geoespacial e IA. Sensores y drones se suman de forma progresiva. Patagonia, Argentina.";
+  "Detección temprana de incendios forestales con datos satelitales, geoespaciales e IA. Sensores y drones se suman de forma progresiva. Patagonia, Argentina.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
