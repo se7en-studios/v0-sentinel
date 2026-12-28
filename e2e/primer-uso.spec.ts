@@ -31,6 +31,8 @@ for (const size of [
     firstRunTest(
       "pregunta qué vigilar, deja el panel armado y no vuelve a preguntar",
       async ({ page }) => {
+        // loads the panel twice with the map drawn in software: on the CI runner that alone can pass 60 s
+        firstRunTest.setTimeout(120_000);
         await page.goto("/admin");
         const dlg = askedDialog(page);
         await expect(dlg).toBeVisible();
